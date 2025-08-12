@@ -25,7 +25,9 @@ SECRET_KEY = 'django-insecure-kpd4(er+2v3mcld=ay3=$s4oaj#5lf+no7oz#9$!0jsj(k9x%i
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = True
 
-ALLOWED_HOSTS = []
+ALLOWED_HOSTS = ["*"]
+
+CSRF_TRUSTED_ORIGINS = ['https://task-management-co20.onrender.com']
 
 
 # Application definition
